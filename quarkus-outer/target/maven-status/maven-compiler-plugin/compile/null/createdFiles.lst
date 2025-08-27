@@ -1,0 +1,11 @@
+id\epa\quarkusstarter\provider\ObjectMapperProvider.class
+id\epa\quarkusstarter\dto\PersonTransferDto$PersonTransferDtoBuilder.class
+id\epa\quarkusstarter\provider\ProducerEnsurer.class
+id\epa\quarkusstarter\dto\PersonTransferDto.class
+id\epa\quarkusstarter\dto\PersonSubmitResponse.class
+id\epa\quarkusstarter\GreetingResource.class
+id\epa\quarkusstarter\GreetingResource$1Msg.class
+id\epa\quarkusstarter\service\PersonService.class
+id\epa\quarkusstarter\dto\PersonSubmitResponse$PersonSubmitResponseBuilder.class
+id\epa\quarkusstarter\resource\PersonResource.class
+id\epa\quarkusstarter\provider\ProducerProvider.class
